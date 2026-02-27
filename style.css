@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://img.freepik.com/premium-photo/stack-old-book-library_488220-23532.jpg');
+    background-size: cover;       /* Makes the image cover the whole viewport */
+    background-position: center;  /* Centers the image */
+    background-repeat: no-repeat; /* Prevents tiling */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+     background: linear-gradient(135deg, #fb6597, #b9ebab);
+    padding: 30px;
+    border-radius: 30px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+h2 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    margin-bottom: 80px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4e73df;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f25715;
+}
+
+a {
+    color: #4e73df;
+    text-decoration: none;
+}
+/* ===== GENERAL STYLING ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+/* SIDEBAR */
+.sidebar {
+    .sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 100px;
+    height: 90px;
+    margin-right: 10px;
+}
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(135deg, #102628, #efe531);
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+
+/* COLLAPSED STATE */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 20px;
+}
+
+#toggleBtn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* MENU */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li:hover {
+    background: #1e293b;
+    transform: translateX(5px);
+}
+
+.sidebar ul li.active {
+    background: #2563eb;
+}
+
+/* ICON */
+.icon {
+    font-size: 18px;
+}
+
+/* HIDE TEXT WHEN COLLAPSED */
+.sidebar.collapsed .text {
+    display: none;
+}
+
+/* MAIN CONTENT SHIFT */
+.main {
+    margin-left: 240px;
+    transition: margin-left 0.3s ease;
+}
+
+.sidebar.collapsed ~ .main {
+    margin-left: 70px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: fixed;
+        left: -240px;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .main {
+        margin-left: 0;
+    }
+}
+
+/* ===== BACKGROUND IMAGES ===== */
+
+/* Global background (for login/register pages) */
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    line-height: 1.6;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Background for auth pages (login/register) */
+body.auth-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://my.chartered.college/wp-content/uploads/2021/10/martin-adams-1062002-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.15;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Background for dashboard page */
+body.dashboard-page {
+    background: none; /* Remove the gradient for dashboard */
+}
+
+body.dashboard-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://cdn.analyticsvidhya.com/wp-content/uploads/2024/10/82860library-management-system.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.15; /* Very subtle so content remains readable */
+    pointer-events: none;
+    z-index: 0;
+}
+/* Background for dashboard page - CLEAR IMAGE */
+body.dashboard-page::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://cdn.analyticsvidhya.com/wp-content/uploads/2024/10/82860library-management-system.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1; /* Full opacity */
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Ensure dashboard content has proper background for readability */
+.dashboard-wrapper {
+    position: relative;
+    z-index: 1;
+}
+.dashboard-sidebar {
+
+    backdrop-filter: blur(5px);
+    margin: 20px 0 20px 20px;
+    border-radius: 20px 0 0 20px;
+}
+
+.dashboard-main {
+    backdrop-filter: blur(5px);
+    margin: 20px 20px 20px 0;
+    border-radius: 0 20px 20px 0;
+    padding: 30px;
+}
+
+
+/* Optional: Add a subtle overlay to the dashboard background */
+body.dashboard-page::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(11, 47, 78, 0.3), rgba(26, 75, 109, 0.3));
+    pointer-events: none;
+    z-index: 0;
+}

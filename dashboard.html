@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KnowledgeHub Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page"> <!-- Add this class -->
+    <div class="dashboard-wrapper">
+        <!-- Your dashboard sidebar and main content -->
+        <aside class="dashboard-sidebar" id="sidebar">
+            <!-- Sidebar content -->
+        </aside>
+
+        <main class="dashboard-main" id="mainContent">
+            <!-- Main content will be loaded here -->
+        </main>
+    </div>
+
+<div class="sidebar">
+    <ul>
+        <li onclick="showSection('dashboard')" class="active">Dashboard</li>
+        <li onclick="showSection('catalog')">Book Catalog</li>
+        <li onclick="showSection('borrow')">Borrowed Books</li>
+        <li onclick="showSection('reservation')">Reservations</li>
+        <li onclick="showSection('profile')">Profile</li>
+        <li onclick="logout()">Logout</li>
+    </ul>
+</div>
+<div class="main">
+
+   <div class="sidebar-header">
+    
+    <img src="https://file.aiquickdraw.com/imgcompressed/img/compressed_183aac1caa8f073b360f940b86b9569e.webp" 
+         alt="Logo" 
+         class="logo">
+
+    <h2>KnowledgeHub</h2>
+
+    <button id="toggleBtn">☰</button>
+
+</div>
+
+    <ul>
+        <li onclick="showSection('dashboardSection')" class="active">
+            <span class="icon">🏠</span>
+            <span class="text">Dashboard</span>
+        </li>
+
+        <li onclick="showSection('catalogSection')">
+            <span class="icon">📖</span>
+            <span class="text">Catalog</span>
+        </li>
+
+        <li onclick="showSection('borrowSection')">
+            <span class="icon">📦</span>
+            <span class="text">Borrowed</span>
+        </li>
+
+        <li onclick="showSection('reservationSection')">
+            <span class="icon">📌</span>
+            <span class="text">Reservations</span>
+        </li>
+
+        <li onclick="showSection('profileSection')">
+            <span class="icon">👤</span>
+            <span class="text">Profile</span>
+        </li>
+    </ul>
+
+</div>  
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
